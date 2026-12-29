@@ -1,0 +1,10 @@
+{
+  "flywire_version": 783,
+  "source_rows": 130054535,
+  "unique_synapse_ids": 54492922,
+  "exact_directed_pairs": 15091983,
+  "matched_pair_assignments": 54492922,
+  "exact_xyz_endpoints": 108985844,
+  "exact_neuropils": 54492922,
+  "unmatched_model_ids": 0
+}

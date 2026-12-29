@@ -1,0 +1,134 @@
+{
+  "identical_intervals": 400,
+  "identical_spikes": 7256,
+  "changed_facets": {
+    "moved": 3962,
+    "empty": 2253,
+    "emptyNormal": 2253
+  },
+  "range_mm": 39.039,
+  "intervals_before_MN9": 189,
+  "conditions": {
+    "normal": {
+      "path_mm": 19.401,
+      "fired": 73122,
+      "collisions": 0,
+      "touched": true,
+      "ate": true,
+      "brushed": false,
+      "MN9": 246,
+      "aDN1": 0,
+      "oDN1": 108
+    },
+    "noMN9": {
+      "path_mm": 23.334,
+      "fired": 42025,
+      "collisions": 0,
+      "touched": true,
+      "ate": false,
+      "brushed": false,
+      "MN9": 5,
+      "aDN1": 0,
+      "oDN1": 128
+    },
+    "noOdorTaste": {
+      "path_mm": 39.039,
+      "fired": 7256,
+      "collisions": 12,
+      "touched": false,
+      "ate": false,
+      "brushed": false,
+      "MN9": 0,
+      "aDN1": 0,
+      "oDN1": 235
+    },
+    "moved": {
+      "path_mm": 39.039,
+      "fired": 7256,
+      "collisions": 12,
+      "touched": false,
+      "ate": false,
+      "brushed": false,
+      "MN9": 0,
+      "aDN1": 0,
+      "oDN1": 235
+    },
+    "empty": {
+      "path_mm": 39.039,
+      "fired": 7256,
+      "collisions": 12,
+      "touched": false,
+      "ate": false,
+      "brushed": false,
+      "MN9": 0,
+      "aDN1": 0,
+      "oDN1": 235
+    },
+    "dust": {
+      "path_mm": 19.659,
+      "fired": 126384,
+      "collisions": 0,
+      "touched": true,
+      "ate": true,
+      "brushed": true,
+      "MN9": 161,
+      "aDN1": 27,
+      "oDN1": 117
+    },
+    "noGroom": {
+      "path_mm": 15.77,
+      "fired": 212786,
+      "collisions": 0,
+      "touched": false,
+      "ate": false,
+      "brushed": false,
+      "MN9": 0,
+      "aDN1": 73,
+      "oDN1": 80
+    },
+    "oDN1": {
+      "path_mm": 0.002,
+      "fired": 10077,
+      "collisions": 0,
+      "touched": false,
+      "ate": false,
+      "brushed": false,
+      "MN9": 0,
+      "aDN1": 0,
+      "oDN1": 110
+    },
+    "noP9": {
+      "path_mm": 0.002,
+      "fired": 6782,
+      "collisions": 0,
+      "touched": false,
+      "ate": false,
+      "brushed": false,
+      "MN9": 0,
+      "aDN1": 0,
+      "oDN1": 0
+    },
+    "emptyNormal": {
+      "path_mm": 39.039,
+      "fired": 7256,
+      "collisions": 12,
+      "touched": false,
+      "ate": false,
+      "brushed": false,
+      "MN9": 0,
+      "aDN1": 0,
+      "oDN1": 235
+    },
+    "blind": {
+      "path_mm": 20.844,
+      "fired": 66797,
+      "collisions": 3,
+      "touched": true,
+      "ate": true,
+      "brushed": false,
+      "MN9": 245,
+      "aDN1": 0,
+      "oDN1": 113
+    }
+  }
+}

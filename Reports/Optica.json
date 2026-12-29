@@ -1,0 +1,12 @@
+{
+  "resolution": [
+    1440,
+    900
+  ],
+  "background_gradient_ratio": 0.35238,
+  "brain_gradient_ratio": 1.0,
+  "other_panel_max_change": 0,
+  "revealed_blue_pixels": 4971,
+  "spike_pixels_above_23": 3002,
+  "spike_pixels_outside_head_sample": 0
+}

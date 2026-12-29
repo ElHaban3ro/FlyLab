@@ -1,0 +1,4 @@
+seed=42 rate=200Hz wall=0.2225s Brian2=16330 Unity=16330 diff=0 identical=True
+seed=43 rate=0Hz wall=0.0000s Brian2=0 Unity=0 diff=0 identical=True
+seed=44 rate=200Hz wall=0.1843s Brian2=16981 Unity=16981 diff=0 identical=True
+seed=45 rate=200Hz wall=0.1720s Brian2=16626 Unity=16626 diff=0 identical=True

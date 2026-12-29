@@ -1,0 +1,2 @@
+b214970b55d2fbe0853bba536fdcb9e28730f4eb7ab06f600491df795da683cd  atlas/annotations.tsv
+75637dc4aee119211ab20788da0cb6c5a0495cc4bdaf9ae09cd17a7a44cf34b1  atlas/JFRC2NP.surf.fw.zip

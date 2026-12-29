@@ -1,0 +1,103 @@
+/* Fer Editorial. Darkness carries structure, light carries the measurement. */
+.lab .edition { padding: 0 10px; color: #d5d9dd; }
+.lab .figure-heading { height: 175px; align-items: center; justify-content: flex-end; padding-bottom: 9px; flex-shrink: 0; }
+.lab .story-tools { position:absolute; top:18px; right:24px; }
+.lab .headline { font-size: 73px; letter-spacing: -1px; }
+.lab .headline.emphasis { margin-left: 16px; padding-right: 16px; }
+.lab .subline { font-size: 21px; color: #bdbdbd; margin-top: 10px; }
+.lab .figure-notes { height: 161px; flex-shrink: 0; align-items: flex-start; }
+.lab .figure-note { flex-grow: 1; flex-basis: 0; align-items:center; padding-top: 7px; }
+.lab .figure-left { flex-grow: 1.08; }
+.lab .figure-text { width:94%;height:42px; flex-shrink:0; justify-content:center; align-items:center; }
+.lab .caption-fallback {font-size:27px;}
+.lab .figure-value { font-size: 19px; color: #c6c6c6; margin-top: 7px; }
+.lab .figure-strip {width: 383px; height: 28px; margin-top: 15px;}
+.lab.figure .instruments { display: none; }
+.lab .contrast { display:none; }
+.lab.fer .contrast { display:flex; }
+.lab.fer.figure .contrast { display:none; }
+.lab.fer {
+    --base: #000000;
+    --bar: #080808;
+    --raised: #151515;
+    --line: #292929;
+    --quiet: #aaaaaa;
+    --bright: #f8f8f8;
+    --ice: #ffffff;
+    --left: #9ce3cd;
+    --right: #ffa0af;
+    --input: #f6d394;
+    background-color: black;
+}
+.lab.fer .header { border-bottom-color:#242424; padding: 0 24px; }
+.lab.fer .logo {font-size: 33px;letter-spacing:-1.5px; margin-left: 9px;}
+.lab.fer Button {border-radius: 4px; transition-duration:150ms;}
+.lab.fer Button:hover {background-color: #1c1c1c;color:white;}
+.lab.fer Button:active {background-color: #303030;}
+.lab.fer .button-border {border-color: #484848;}
+.lab.fer .sep {margin:0 14px;}
+.lab.fer .time-control {background-color:transparent; color:#e6e6e6; font-size:14px;}
+.lab.fer .time-control:hover {background-color:#191919;}
+.lab.fer .clock {color:#f5f5f5;}
+.lab.fer .edition {color:white;}
+.lab.fer .edition:hover {background-color:#191919;}
+.lab.fer .tabs {background-color:transparent;padding:0;border-radius:0;}
+.lab.fer .tab, .lab.fer .board-title { color:#a5a5a5; min-height:34px; padding: 0 4px; border-radius:0; margin-right:16px; }
+.lab.fer .tab:hover, .lab.fer .board-title:hover { color: white; background-color:rgba(255,255,255,.06); }
+.lab.fer .tab.selected, .lab.fer .board-title.selected { color:white; background-color:transparent; border-bottom-width:1px; border-bottom-color:#fafafa; }
+.lab.fer .board-title { margin-right:0; padding:0 2px; min-height:26px; }
+.lab.fer .header .tab {font-size:16px; margin-right:18px;}
+.lab.fer .stage {border-right-color:#1c1c1c;}
+.lab.fer.figure .stage {border-right-color:transparent;}
+.lab.fer .title {font-size:18px; letter-spacing:-.25px;}
+.lab.fer .specimen-label .title { font-size: 25px; letter-spacing:-.3px; padding-right: 6px; }
+.lab.fer .specimen-meta {font-size:11px;letter-spacing:.25px; margin-top:3px;}
+.lab.fer .view-top {top:17px;left:24px;right:18px;}
+.lab.fer .view-bottom {left:24px;right:17px;bottom:16px;}
+.lab.fer .specimen-label Label, .lab.fer .view-bottom Label {text-shadow:0 1px 3px black;}
+.lab.fer .chip, .lab.fer .optics {background-color:rgba(0,0,0,.58);border-radius:4px;}
+.lab.fer .chip {margin-left:4px;}
+.lab.fer .optics {padding:1px 2px;}
+.lab.fer .optical {padding:0 9px; color:#a1a1a1;}
+.lab.fer .chip:hover, .lab.fer .optical:hover {background-color:#222; color:white;}
+.lab.fer .optical.chip {color:#efefef;}
+.lab.fer .optical.selected, .lab.fer .enabled-tool {color:white; background-color:rgba(255,255,255,.11);}
+.lab.fer .scale-bar {border-color:#dadada; border-bottom-width: 1px;}
+.lab.fer .map-caption {padding:5px 6px;color:#c1c1c1;background-color:rgba(0,0,0,.74);}
+.lab.fer .map-caption.coordinates {background-color:rgba(0,0,0,.96);color:var(--input);}
+.lab.fer .detail-band {background-color:rgba(0,0,0,.78); border-top-color:#303030;border-top-width:1px; border-radius:0; padding:0 0 0 4px; left:18px;right:18px;}
+.lab.fer .footer {background-color:rgba(0,0,0,.53); border-color:#303030;}
+.lab.fer .size, .lab.fer .axis, .lab.fer .tick, .lab.fer .hint {color:#ababab;}
+.lab.fer .counter {font-size:15px;}
+.lab.fer .primary {background-color:#f5f5f5; color:#0b0b0b; border-radius:4px;font-size:15px; }
+.lab.fer .primary:hover {background-color:#dcdcdc;color:black;}
+.lab.fer .primary:active {background-color:#c1c1c1;color:black;}
+.lab.fer .motor-plot, .lab.fer .mini-map {background-color:transparent;}
+.lab.fer .meter,.lab.fer .meter-fill {height:3px;border-radius:1px;}
+.lab.fer .meter {background-color: #2d2d2d;}
+.lab.fer .review-bar.reviewing { color: var(--input); }
+.lab.fer .channel:hover,.lab.fer .review-bar:hover {background-color:#161616;}
+.lab.fer .map-label {font-size:12px;}
+.lab.fer .map-label.pinned {background-color:#252525; color:white;}
+.lab.fer .modal-back {background-color:rgba(0,0,0,.76);}
+.lab.fer .modal {border-radius:7px; border-color:#434343; background-color:#090909;}
+.lab.fer .modal-title {font-size:26px;letter-spacing:-.4px;}
+.lab.fer .copy {color:#cccccc;font-size:14px;}
+.lab.fer .copy.small {font-size:13px;}
+.lab.fer .readout {background-color:#050505;}
+.lab.fer .field .unity-base-text-field__input {color:white; background-color:#010101; border-color:#444; border-radius:3px; --unity-cursor-color:#ddd; --unity-selection-color:#505050;}
+.lab.fer .field:focus .unity-base-text-field__input {border-color:#aaa;}
+.lab.fer .flag {border-radius:3px;color:#aaa;background-color:transparent;border-color:#393939;padding-left:24px;}
+.lab.fer .flag.flag-on {background-color:#1b1b1b; color:white; border-color:#414141;}
+.lab.fer .flag-indicator {position:absolute;left:12px;top:10px;width:8px;height:8px;border-width:1px;border-radius:4px;border-color:#909090;}
+.lab.fer .flag-on .flag-indicator {background-color:#f8f8f8;border-color:white;}
+.lab.fer .flag:hover {border-color:white;background-color:#252525;}
+.lab.fer .result.current-pair {background-color:#202020;border-color:#4d4d4d;}
+.lab.fer .trace-start, .lab.fer .pair-test {color:#eee;border-color:#434343;}
+.lab.fer .trace-start:hover {background-color:#222;}
+.lab.fer .hover-note, .lab.fer .notice, .lab.fer .chart-note {background-color:#181818;color:#eee;border-color:#494949;border-width:1px;border-radius:4px;}
+.lab.fer SliderInt .unity-base-slider__tracker {background-color:#444;}
+.lab.fer SliderInt .unity-base-slider__dragger {border-color:#eee;}
+.lab.fer .unity-scroller--vertical .unity-base-slider__tracker {background-color:#111;}
+.lab.fer .unity-scroller--vertical .unity-base-slider__dragger {background-color:#444;}
+.lab.fer .unity-scroller--vertical .unity-base-slider__dragger:hover {background-color:#aaa;}

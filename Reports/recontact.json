@@ -1,0 +1,31 @@
+{
+  "seed": 637,
+  "hz": 200,
+  "schedule_ms": [
+    [
+      120,
+      false
+    ],
+    [
+      230,
+      true
+    ],
+    [
+      140,
+      false
+    ],
+    [
+      310,
+      true
+    ],
+    [
+      200,
+      false
+    ]
+  ],
+  "native": 9591,
+  "brian2": 9591,
+  "mn9_left": 35,
+  "mn9_right": 54,
+  "identical": true
+}

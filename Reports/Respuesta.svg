@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="498" viewBox="0 0 1100 498" role="img" aria-labelledby="title desc">
+<title id="title">Respuesta de MN9 según frecuencia de entrada</title>
+<desc id="desc">Dos grupos de neuronas gustativas, veinte repeticiones por frecuencia y grupo, media y desviación estándar muestral.</desc>
+<rect width="1100" height="498" fill="#0c1521" rx="17"/>
+<text x="38" y="46" fill="#f1f7ff" font-size="26" font-weight="650" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="start">Disparos de MN9 en un segundo</text>
+<text x="38" y="76" fill="#b3c7da" font-size="16" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="start">Media y desviación estándar de 20 repeticiones por punto</text>
+<text x="83" y="121" fill="#f1f7ff" font-size="18" font-weight="600" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="start">Eon  ·  21 GRN</text>
+<path d="M83 406L506 406" fill="none" stroke="#24354a" stroke-width="1"/>
+<text x="67" y="411" fill="#b3c7da" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="end">0</text>
+<path d="M83 362.8L506 362.8" fill="none" stroke="#24354a" stroke-width="1"/>
+<text x="67" y="367.8" fill="#b3c7da" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="end">20</text>
+<path d="M83 319.6L506 319.6" fill="none" stroke="#24354a" stroke-width="1"/>
+<text x="67" y="324.6" fill="#b3c7da" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="end">40</text>
+<path d="M83 276.4L506 276.4" fill="none" stroke="#24354a" stroke-width="1"/>
+<text x="67" y="281.4" fill="#b3c7da" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="end">60</text>
+<path d="M83 233.2L506 233.2" fill="none" stroke="#24354a" stroke-width="1"/>
+<text x="67" y="238.2" fill="#b3c7da" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="end">80</text>
+<path d="M83 190L506 190" fill="none" stroke="#24354a" stroke-width="1"/>
+<text x="67" y="195" fill="#b3c7da" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="end">100</text>
+<path d="M83 146.8L506 146.8" fill="none" stroke="#24354a" stroke-width="1"/>
+<text x="67" y="151.8" fill="#b3c7da" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="end">120</text>
+<path d="M83 406L83 411" fill="none" stroke="#7d92ac" stroke-width="1"/>
+<text x="83" y="431" fill="#9eb3ca" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">0</text>
+<path d="M153.5 406L153.5 411" fill="none" stroke="#7d92ac" stroke-width="1"/>
+<text x="153.5" y="431" fill="#9eb3ca" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">50</text>
+<path d="M224 406L224 411" fill="none" stroke="#7d92ac" stroke-width="1"/>
+<text x="224" y="431" fill="#9eb3ca" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">100</text>
+<path d="M294.5 406L294.5 411" fill="none" stroke="#7d92ac" stroke-width="1"/>
+<text x="294.5" y="431" fill="#9eb3ca" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">150</text>
+<path d="M365 406L365 411" fill="none" stroke="#7d92ac" stroke-width="1"/>
+<text x="365" y="431" fill="#ffcb6b" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">200</text>
+<path d="M435.5 406L435.5 411" fill="none" stroke="#7d92ac" stroke-width="1"/>
+<text x="435.5" y="431" fill="#9eb3ca" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">250</text>
+<path d="M506 406L506 411" fill="none" stroke="#7d92ac" stroke-width="1"/>
+<text x="506" y="431" fill="#9eb3ca" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">300</text>
+<text x="294.5" y="467" fill="#b3c7da" font-size="15" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">Frecuencia por GRN (Hz)</text>
+<path d="M365.0 145V406" stroke-dasharray="4 4" stroke="#a9884f"/>
+<path d="M153.5 379.613L153.5 363.699" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M148.5 363.699L158.5 363.699" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M148.5 379.613L158.5 379.613" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M224 309.405L224 290.915" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M219 290.915L229 290.915" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M219 309.405L229 309.405" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M294.5 286.234L294.5 265.702" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M289.5 265.702L299.5 265.702" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M289.5 286.234L299.5 286.234" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M365 281.117L365 265.419" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M360 265.419L370 265.419" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M360 281.117L370 281.117" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<text x="365" y="305.268" fill="#59e2bd" font-size="14" font-weight="600" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">61,45</text>
+<path d="M435.5 276.696L435.5 255.584" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M430.5 255.584L440.5 255.584" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M430.5 276.696L440.5 276.696" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M506 266.01L506 245.534" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M501 245.534L511 245.534" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M501 266.01L511 266.01" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<polyline points="83,406 153.5,371.656 224,300.16 294.5,275.968 365,273.268 435.5,266.14 506,255.772" stroke-width="2.7" stroke="#59e2bd" fill="none"/>
+<circle cx="83" cy="406" r="3.8" fill="#59e2bd"/>
+<circle cx="153.5" cy="371.656" r="3.8" fill="#59e2bd"/>
+<circle cx="224" cy="300.16" r="3.8" fill="#59e2bd"/>
+<circle cx="294.5" cy="275.968" r="3.8" fill="#59e2bd"/>
+<circle cx="365" cy="273.268" r="3.8" fill="#59e2bd"/>
+<circle cx="435.5" cy="266.14" r="3.8" fill="#59e2bd"/>
+<circle cx="506" cy="255.772" r="3.8" fill="#59e2bd"/>
+<path d="M153.5 371.885L153.5 351.123" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M148.5 351.123L158.5 351.123" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M148.5 371.885L158.5 371.885" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M224 269.618L224 254.886" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M219 254.886L229 254.886" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M219 269.618L229 269.618" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M294.5 232.312L294.5 212.272" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M289.5 212.272L299.5 212.272" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M289.5 232.312L299.5 232.312" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M365 217.596L365 196.532" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M360 196.532L370 196.532" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M360 217.596L370 217.596" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<text x="365" y="187.064" fill="#ff8298" font-size="14" font-weight="600" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">92,10</text>
+<path d="M435.5 201.889L435.5 182.647" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M430.5 182.647L440.5 182.647" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M430.5 201.889L440.5 201.889" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M506 190.06L506 171.58" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M501 171.58L511 171.58" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M501 190.06L511 190.06" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<polyline points="83,406 153.5,361.504 224,262.252 294.5,222.292 365,207.064 435.5,192.268 506,180.82" stroke-width="2.7" stroke="#ff8298" fill="none"/>
+<circle cx="83" cy="406" r="3.8" fill="#ff8298"/>
+<circle cx="153.5" cy="361.504" r="3.8" fill="#ff8298"/>
+<circle cx="224" cy="262.252" r="3.8" fill="#ff8298"/>
+<circle cx="294.5" cy="222.292" r="3.8" fill="#ff8298"/>
+<circle cx="365" cy="207.064" r="3.8" fill="#ff8298"/>
+<circle cx="435.5" cy="192.268" r="3.8" fill="#ff8298"/>
+<circle cx="506" cy="180.82" r="3.8" fill="#ff8298"/>
+<text x="614" y="121" fill="#f1f7ff" font-size="18" font-weight="600" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="start">Solo LB3c  ·  10 GRN</text>
+<path d="M614 406L1037 406" fill="none" stroke="#24354a" stroke-width="1"/>
+<text x="598" y="411" fill="#b3c7da" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="end">0</text>
+<path d="M614 362.8L1037 362.8" fill="none" stroke="#24354a" stroke-width="1"/>
+<text x="598" y="367.8" fill="#b3c7da" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="end">20</text>
+<path d="M614 319.6L1037 319.6" fill="none" stroke="#24354a" stroke-width="1"/>
+<text x="598" y="324.6" fill="#b3c7da" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="end">40</text>
+<path d="M614 276.4L1037 276.4" fill="none" stroke="#24354a" stroke-width="1"/>
+<text x="598" y="281.4" fill="#b3c7da" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="end">60</text>
+<path d="M614 233.2L1037 233.2" fill="none" stroke="#24354a" stroke-width="1"/>
+<text x="598" y="238.2" fill="#b3c7da" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="end">80</text>
+<path d="M614 190L1037 190" fill="none" stroke="#24354a" stroke-width="1"/>
+<text x="598" y="195" fill="#b3c7da" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="end">100</text>
+<path d="M614 146.8L1037 146.8" fill="none" stroke="#24354a" stroke-width="1"/>
+<text x="598" y="151.8" fill="#b3c7da" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="end">120</text>
+<path d="M614 406L614 411" fill="none" stroke="#7d92ac" stroke-width="1"/>
+<text x="614" y="431" fill="#9eb3ca" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">0</text>
+<path d="M684.5 406L684.5 411" fill="none" stroke="#7d92ac" stroke-width="1"/>
+<text x="684.5" y="431" fill="#9eb3ca" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">50</text>
+<path d="M755 406L755 411" fill="none" stroke="#7d92ac" stroke-width="1"/>
+<text x="755" y="431" fill="#9eb3ca" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">100</text>
+<path d="M825.5 406L825.5 411" fill="none" stroke="#7d92ac" stroke-width="1"/>
+<text x="825.5" y="431" fill="#9eb3ca" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">150</text>
+<path d="M896 406L896 411" fill="none" stroke="#7d92ac" stroke-width="1"/>
+<text x="896" y="431" fill="#ffcb6b" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">200</text>
+<path d="M966.5 406L966.5 411" fill="none" stroke="#7d92ac" stroke-width="1"/>
+<text x="966.5" y="431" fill="#9eb3ca" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">250</text>
+<path d="M1037 406L1037 411" fill="none" stroke="#7d92ac" stroke-width="1"/>
+<text x="1037" y="431" fill="#9eb3ca" font-size="13" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">300</text>
+<text x="825.5" y="467" fill="#b3c7da" font-size="15" font-weight="400" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">Frecuencia por GRN (Hz)</text>
+<path d="M896.0 145V406" stroke-dasharray="4 4" stroke="#a9884f"/>
+<path d="M684.5 406.138L684.5 397.006" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M679.5 397.006L689.5 397.006" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M679.5 406.138L689.5 406.138" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M755 355.285L755 340.291" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M750 340.291L760 340.291" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M750 355.285L760 355.285" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M825.5 324.652L825.5 306.988" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M820.5 306.988L830.5 306.988" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M820.5 324.652L830.5 324.652" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M896 318.492L896 298.46" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M891 298.46L901 298.46" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M891 318.492L901 318.492" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<text x="896" y="340.476" fill="#59e2bd" font-size="14" font-weight="600" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">45,15</text>
+<path d="M966.5 308.254L966.5 291.418" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M961.5 291.418L971.5 291.418" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M961.5 308.254L971.5 308.254" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M1037 308.359L1037 285.265" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M1032 285.265L1042 285.265" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<path d="M1032 308.359L1042 308.359" fill="none" stroke="#59e2bd" stroke-width="1.4"/>
+<polyline points="614,406 684.5,401.572 755,347.788 825.5,315.82 896,308.476 966.5,299.836 1037,296.812" stroke-width="2.7" stroke="#59e2bd" fill="none"/>
+<circle cx="614" cy="406" r="3.8" fill="#59e2bd"/>
+<circle cx="684.5" cy="401.572" r="3.8" fill="#59e2bd"/>
+<circle cx="755" cy="347.788" r="3.8" fill="#59e2bd"/>
+<circle cx="825.5" cy="315.82" r="3.8" fill="#59e2bd"/>
+<circle cx="896" cy="308.476" r="3.8" fill="#59e2bd"/>
+<circle cx="966.5" cy="299.836" r="3.8" fill="#59e2bd"/>
+<circle cx="1037" cy="296.812" r="3.8" fill="#59e2bd"/>
+<path d="M684.5 400.397L684.5 390.003" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M679.5 390.003L689.5 390.003" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M679.5 400.397L689.5 400.397" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M755 335.04L755 313.448" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M750 313.448L760 313.448" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M750 335.04L760 335.04" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M825.5 281.45L825.5 261.846" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M820.5 261.846L830.5 261.846" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M820.5 281.45L830.5 281.45" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M896 263.414L896 241.434" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M891 241.434L901 241.434" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M891 263.414L901 263.414" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<text x="896" y="232.424" fill="#ff8298" font-size="14" font-weight="600" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="middle">71,10</text>
+<path d="M966.5 251.413L966.5 230.755" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M961.5 230.755L971.5 230.755" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M961.5 251.413L971.5 251.413" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M1037 232.77L1037 215.702" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M1032 215.702L1042 215.702" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<path d="M1032 232.77L1042 232.77" fill="none" stroke="#ff8298" stroke-width="1.4"/>
+<polyline points="614,406 684.5,395.2 755,324.244 825.5,271.648 896,252.424 966.5,241.084 1037,224.236" stroke-width="2.7" stroke="#ff8298" fill="none"/>
+<circle cx="614" cy="406" r="3.8" fill="#ff8298"/>
+<circle cx="684.5" cy="395.2" r="3.8" fill="#ff8298"/>
+<circle cx="755" cy="324.244" r="3.8" fill="#ff8298"/>
+<circle cx="825.5" cy="271.648" r="3.8" fill="#ff8298"/>
+<circle cx="896" cy="252.424" r="3.8" fill="#ff8298"/>
+<circle cx="966.5" cy="241.084" r="3.8" fill="#ff8298"/>
+<circle cx="1037" cy="224.236" r="3.8" fill="#ff8298"/>
+<path d="M725 51L750 51" fill="none" stroke="#59e2bd" stroke-width="3"/>
+<text x="758" y="56" fill="#59e2bd" font-size="15" font-weight="500" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="start">MN9 izquierda</text>
+<path d="M900 51L925 51" fill="none" stroke="#ff8298" stroke-width="3"/>
+<text x="933" y="56" fill="#ff8298" font-size="15" font-weight="500" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" text-anchor="start">MN9 derecha</text>
+</svg>

@@ -1,0 +1,19 @@
+#!/bin/zsh
+set -eu
+cd "${0:A:h}"
+function requireClosedPlayer() {
+    if pgrep -x -U "$(id -u)" FlyLab >/dev/null; then
+        echo "No se inicia la prueba porque ya hay un FlyLab abierto." >&2
+        exit 73
+    fi
+}
+requireClosedPlayer
+export FLY_TEST=1
+export FLY_TARGET=".scratch/Verification.app"
+mkdir -p .scratch
+./Engine/stage.sh "${1:-Build}" || { tail -28 /tmp/fly-stage-${1:-Build}.log; exit 1; }
+shift || :
+requireClosedPlayer
+typeset -a flags
+if [[ "${FLY_VISIBLE:-0}" == 0 ]]; then flags=(-batchmode); fi
+"$FLY_TARGET/Contents/MacOS/FlyLab" "${flags[@]}" -screen-fullscreen 0 -screen-width "${WIDTH:-1440}" -screen-height "${HEIGHT:-900}" -verifyFly -logFile /tmp/fly-check.log "$@"

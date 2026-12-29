@@ -1,0 +1,18 @@
+Offscreen target 1440x900
+FlyLab initialized. Indexed 138639 skeletons. Synapses: True
+Camera cache verified, no 3D passes while resting and orbit refreshes independently.
+Single click verified, no pre-contact events, 16,330 spikes in one second.
+Assay 43, 0 cells fired, 0 spikes, L=0, R=0
+Assay 44, 410 cells fired, 16981 spikes, L=63, R=96
+Assay 45, 397 cells fired, 16626 spikes, L=57, R=84
+Assay 42, 410 cells fired, 16330 spikes, L=60, R=89
+Optics verified, both lobes, aperture, exterior, 26 recent SWC arbors, 176 glints, time 0 / 258 / 10000, four orbits and hidden map.
+Population 410 active neurons, 3768792 SWC segments
+Single-cell raster verified, MN9 left 27.6 ms and DNge062 733.5 ms.
+Sample synapse GNG   ·   ID 184272127    /   481.440 / 347.468 / 186.140 µm
+Comparison verified, CB0553 to MN9 left, 60 vs 15 spikes.
+Pulse 600 ms, withdrawal 400 ms. Exact 10279 / 292 residual.
+Measured 1440x900: 25.38 fps, 0.933 biological s/s, max frame 0.2175 s, 158412 spikes
+Circuit 1440x900: 33.87 fps, 0.998 biological s/s, max frame 0.0504 s, 33 extra arbors
+Population live 1440x900: 26.72 fps, 0.980 biological s/s, max frame 0.1173 s, 395 trees
+FlyLab verification complete

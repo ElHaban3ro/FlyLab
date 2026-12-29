@@ -1,0 +1,26 @@
+{
+  "Mosca-con-sacarosa": {
+    "width": 4096,
+    "height": 2816,
+    "opaque": 1348721,
+    "translucent": 1162451,
+    "transparent_edges": true,
+    "max_black_error": 1
+  },
+  "Cerebro": {
+    "width": 4096,
+    "height": 2304,
+    "opaque": 1675808,
+    "translucent": 2090097,
+    "transparent_edges": true,
+    "max_black_error": 1
+  },
+  "Mosca": {
+    "width": 4096,
+    "height": 2816,
+    "opaque": 1333118,
+    "translucent": 893725,
+    "transparent_edges": true,
+    "max_black_error": 1
+  }
+}

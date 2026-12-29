@@ -1,0 +1,7 @@
+group,seed,spikes,active,mn9_left,mn9_right,identical_ids,identical_times
+LB3c,42,9990,343,47,72,True,True
+benchmark,42,16330,410,60,89,True,True
+benchmark,43,0,0,0,0,True,True
+benchmark,44,16981,410,63,96,True,True
+benchmark,45,16626,397,57,84,True,True
+recontact,637,9591,383,35,54,True,True

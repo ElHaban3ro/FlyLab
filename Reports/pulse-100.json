@@ -1,0 +1,11 @@
+{
+  "hz": 100,
+  "seed": 27491,
+  "stimulus_ms": 600,
+  "rest_ms": 400,
+  "native": 5633,
+  "brian2": 5633,
+  "post_withdrawal": 61,
+  "last_ms": 629.6,
+  "identical": true
+}

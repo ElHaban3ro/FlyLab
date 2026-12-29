@@ -1,0 +1,69 @@
+#!/bin/zsh
+set -eu
+cd "${0:A:h}"
+if pgrep -x -U "$(id -u)" FlyLab >/dev/null; then
+    echo "Se conserva la sesión actual. La grabación necesita FlyLab cerrado." >&2
+    exit 73
+fi
+mkdir -p .scratch
+if [[ "${1:-}" == "--capas" ]]; then
+    export FLY_LAYERS="${FLY_LAYERS:-$PWD/Reports/Capas}"
+    export FLY_LOG="${FLY_LOG:-/tmp/fly-layers.log}"
+    player="${FLY_TARGET:-Build/FlyLab.app}/Contents/MacOS/FlyLab"
+    "$player" -batchmode -screen-fullscreen 0 -screen-width 1440 -screen-height 900 \
+        -verifyFly -layersFly -logFile "$FLY_LOG" > /tmp/fly-layers-stdout.log 2>&1 || {
+        tail -24 "$FLY_LOG";exit 1
+    }
+    grep -q 'Layers ready. 10000 ticks, 16330 spikes.' "$FLY_LOG"
+    grep 'Capa guardada' "$FLY_LOG"
+    exit 0
+fi
+export FLY_FRAMES="$(mktemp -d "$PWD/.scratch/demo.XXXXXX")"
+movie="Reports/FlyLab.mp4"
+frames=780
+if [[ "${1:-}" == "--walk" || "${1:-}" == "--margen" ]]; then
+    movie="Reports/Exploracion.mp4"
+    frames=690
+    clipArgs=(-walkClip)
+    if [[ "$1" == "--margen" ]]; then
+        movie="Reports/Margen.mp4"
+        clipArgs+=(-figureClip)
+        export FLY_LOG="${FLY_LOG:-/tmp/fly-margen-video.log}"
+    fi
+    export WIDTH="${WIDTH:-1920}" HEIGHT="${HEIGHT:-1080}"
+    export FLY_LOG="${FLY_LOG:-/tmp/fly-walk-video.log}"
+    ./Engine/inspect_walk.sh "${clipArgs[@]}"
+    grep -q "Walk clip saved $frames frames" "${FLY_LOG:-/tmp/fly-walk.log}"
+elif [[ "${1:-}" == "--azucar" ]]; then
+    movie="Reports/Margen/Sacarosa.mp4"
+    mkdir -p "${movie:h}"
+    frames=450
+    export FLY_LOG="${FLY_LOG:-/tmp/fly-sugar-video.log}"
+    player="${FLY_TARGET:-Build/FlyLab.app}/Contents/MacOS/FlyLab"
+    "$player" -batchmode -screen-fullscreen 0 -screen-width "${WIDTH:-2688}" -screen-height "${HEIGHT:-2016}" \
+        -verifyFly -demoOnly -sugarClip -logFile "$FLY_LOG" > /tmp/fly-sugar-stdout.log 2>&1 || {
+        tail -24 "$FLY_LOG";exit 1
+    }
+    grep -q 'Sugar clip export ' "$FLY_LOG"
+elif [[ "${1:-}" == "--verify" ]]; then
+    ./inspect Build -benchmarkFly -demoFly
+    Science/.venv/bin/python Science/report.py
+elif [[ "${1:-}" == "--macro" ]]; then
+    movie="Reports/Cabeza.mp4"
+    frames=390
+    ./inspect Build -demoOnly -macroClip
+else
+    ./inspect Build -demoOnly
+fi
+if [[ "${1:-}" != "--walk" && "${1:-}" != "--margen" ]]; then
+    grep -q "FlyLab rendered $frames frames" "${FLY_LOG:-/tmp/fly-check.log}"
+fi
+encoded="$FLY_FRAMES/export.mp4"
+ffmpeg -hide_banner -loglevel error -framerate 30 -i "$FLY_FRAMES/%04d.jpg" -an -pix_fmt yuv420p -c:v libx264 -preset fast -crf 16 -movflags +faststart -y "$encoded"
+ffprobe -v error -show_entries stream=width,height,nb_frames,duration "$encoded"
+if [[ -x Science/.venv/bin/python && ( "${1:-}" == "--margen" || "${1:-}" == "--azucar" ) ]]; then
+    Science/.venv/bin/python Science/check_titles.py "$encoded"
+fi
+mv "$encoded" "$movie"
+rm "$FLY_FRAMES"/*.jpg
+rmdir "$FLY_FRAMES"

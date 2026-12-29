@@ -1,0 +1,37 @@
+{
+  "condition": "Exploracion-42",
+  "projects_over_s": 0.09,
+  "intervals": 156,
+  "first_sample_s": 0.165,
+  "last_sample_s": 2.49,
+  "first_taste_s": 2.505,
+  "median_forward_mm_s": 6.9692,
+  "median_filtered_planar_mm_s": 7.3427,
+  "median_cycle_Hz": 10.3,
+  "counts_by_number_of_grounded_legs": [
+    0,
+    0,
+    3,
+    17,
+    24,
+    51,
+    61
+  ],
+  "grounded_mean": 4.9615,
+  "support_fraction": {
+    "LF": 0.7756,
+    "LM": 0.859,
+    "LH": 0.8782,
+    "RF": 0.75,
+    "RM": 0.8333,
+    "RH": 0.8654
+  },
+  "range_distal_z_mm": {
+    "LF": 0.3836,
+    "LM": 0.399,
+    "LH": 0.1727,
+    "RF": 0.4229,
+    "RM": 0.4067,
+    "RH": 0.1899
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "resolution": [
+    1920,
+    1080
+  ],
+  "stars": 480,
+  "varying_stars": 387,
+  "by_quadrant": [
+    87,
+    75,
+    108,
+    117
+  ],
+  "changed_outside_stars": 0,
+  "active_color_at_rest": 0,
+  "active_color_at_one_second": 5464,
+  "minimum_caption_height": 24.3,
+  "maximum_caption_height": 31.89,
+  "caption_glyphs": 91,
+  "graph_pixels": 16045,
+  "measured_spikes": 16330,
+  "MN9": [
+    60,
+    89
+  ]
+}

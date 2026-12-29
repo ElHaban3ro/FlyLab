@@ -1,0 +1,88 @@
+{
+  "version": "3.1.0",
+  "original_orbita": true,
+  "unchanged_native_plugins": 3,
+  "comparisons_to_3_0": 9,
+  "videos": [
+    {
+      "file": "Margen.mp4",
+      "size": [
+        1920,
+        1080
+      ],
+      "seconds": 23,
+      "frames": 690,
+      "sha256": "07d8f18114fc83d09d9ebbb818152dc0baf2b85f61f1ae0e29d3d423a5f8c528",
+      "files_identical_to_reference": [
+        "spikes.csv",
+        "locomotion.csv",
+        "kinematics.csv",
+        "retina.csv",
+        "stimulus.csv",
+        "active.csv"
+      ],
+      "spikes": 130043
+    },
+    {
+      "file": "Exploracion.mp4",
+      "size": [
+        1920,
+        1080
+      ],
+      "seconds": 23,
+      "frames": 690,
+      "sha256": "c3b853d0dfa874a05d00a9a383f9e292820658f08e810d1e33df10366f308917",
+      "files_identical_to_reference": [
+        "spikes.csv",
+        "locomotion.csv",
+        "kinematics.csv",
+        "retina.csv",
+        "stimulus.csv",
+        "active.csv"
+      ],
+      "spikes": 130043
+    },
+    {
+      "file": "Margen/Sacarosa.mp4",
+      "size": [
+        2688,
+        2016
+      ],
+      "seconds": 15,
+      "frames": 450,
+      "sha256": "a846570bca38fe256ed92e8a633690f3c5d3f1bcd307aab1c9a04aba26ce9a57",
+      "files_identical_to_reference": [
+        "spikes.csv",
+        "stimulus.csv",
+        "active.csv"
+      ],
+      "spikes": 16330
+    }
+  ],
+  "layers": {
+    "Mosca-con-sacarosa": {
+      "width": 4096,
+      "height": 2816,
+      "opaque": 1348721,
+      "translucent": 1162451,
+      "transparent_edges": true,
+      "max_black_error": 1
+    },
+    "Cerebro": {
+      "width": 4096,
+      "height": 2304,
+      "opaque": 1675808,
+      "translucent": 2090097,
+      "transparent_edges": true,
+      "max_black_error": 1
+    },
+    "Mosca": {
+      "width": 4096,
+      "height": 2816,
+      "opaque": 1333118,
+      "translucent": 893725,
+      "transparent_edges": true,
+      "max_black_error": 1
+    }
+  }
+}

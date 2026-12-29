@@ -1,0 +1,22 @@
+Offscreen target 1440x900
+FlyLab initialized. Indexed 138639 skeletons. Synapses: True
+WALK step 66 brain 3616, contacts 6, mode 2, distance 6.999, position (-4.31, 0.50), extension 0
+WALK step 169 brain 13087, contacts 4, mode 4, distance 18.350, position (6.20, 0.95), extension 0
+WALK step 205 brain 24874, contacts 6, mode 5, distance 19.401, position (6.69, 1.34), extension 0.9989481
+WALK step 275 brain 60452, contacts 6, mode 5, distance 19.401, position (6.69, 1.34), extension 1
+WALK step 307 brain 61395, contacts 6, mode 1, distance 21.489, position (8.14, 3.20), extension 0.0006852586
+WALK step 32 brain 1412, contacts 5, mode 2, distance 3.394, position (-7.36, -0.53), extension 0
+WALK step 53 brain 41558, contacts 4, mode 6, distance 3.758, position (-7.37, -0.76), extension 0
+WALK step 130 brain 79625, contacts 5, mode 3, distance 7.047, position (-4.19, -0.23), extension 0
+WALK step 320 brain 126384, contacts 6, mode 5, distance 19.659, position (6.67, 1.55), extension 1
+WALK step 232 brain 27653, contacts 6, mode 4, distance 20.102, position (7.23, 1.90), extension 0
+Automatic dust verified at 6600 ticks, distance 19.64609 mm
+WALK step 309 brain 30212, contacts 6, mode 5, distance 26.860, position (6.59, 2.71), extension 0.9910337
+WALK step 533 brain 10044, contacts 4, mode 1, distance 56.560, position (-12.65, 6.43), extension 0
+WALK step 51 brain 2051, contacts 6, mode 8, distance 3.967, position (-11.61, -5.49), extension 0
+WALK step 351 brain 27358, contacts 6, mode 5, distance 33.263, position (6.85, 1.42), extension 0.994159
+Exploration measured 1440x900: 56.77 fps, 0.237 biological s/s, max frame 0.0835 s, 60452 spikes
+Walking and recovery verified.
+Offscreen target 1920x1080
+FlyLab initialized. Indexed 138639 skeletons. Synapses: True
+Walk clip saved 690 frames at 30 fps. 50400 ticks, 130043 spikes.

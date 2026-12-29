@@ -1,0 +1,4 @@
+Offscreen target 1920x963
+FlyLab initialized. Indexed 138639 skeletons. Synapses: True
+Assay 42, 410 cells fired, 16330 spikes, L=60, R=89
+Optics verified, both lobes, aperture, exterior, 26 recent SWC arbors, 176 glints, time 0 / 258 / 10000, four orbits and hidden map.

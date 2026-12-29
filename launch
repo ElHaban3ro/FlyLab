@@ -1,0 +1,19 @@
+#!/bin/zsh
+set -eu
+cd "${0:A:h}"
+method=${1:-Build}
+case "$method" in
+    Make|Compile|Build) ;;
+    *) echo "Uso: ./launch Make|Compile|Build" >&2; exit 64 ;;
+esac
+file="${FLY_TARGET:-Build/FlyLab.app}"
+if pgrep -x -U "$(id -u)" FlyLab >/dev/null; then
+    echo "FlyLab sigue abierto. Se conserva la sesión y la aplicación actual." >&2
+    exit 73
+fi
+"${UNITY_EDITOR:-$(cat unity-path)}" -batchmode -nographics -quit -projectPath "$PWD" -executeMethod "Assemble.$method" -logFile "/tmp/fly-$method.log"
+if [[ "$method" != Make ]]; then
+    /usr/bin/plutil -replace LSMultipleInstancesProhibited -bool YES "$file/Contents/Info.plist"
+    /usr/bin/codesign --force --sign - --preserve-metadata=entitlements,flags "$file"
+    /usr/bin/codesign --verify --deep --strict "$file"
+fi

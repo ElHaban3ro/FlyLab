@@ -1,0 +1,29 @@
+Library/
+Temp/
+Logs/
+UserSettings/
+Build/
+.venv/
+__pycache__/
+.DS_Store
+*.csproj
+*.sln*
+MUJOCO_LOG.TXT
+
+.archive/
+.scratch/
+Science/atlas/*.parquet
+Science/atlas/*.partial
+Science/**/*.part
+Science/atlas/annotations.tsv
+Science/atlas/*headers
+Science/atlas/*.test
+Engine/*.dylib
+Engine/*.o
+Engine/bench
+Reports/tmp/
+# Regenerados por Science, demasiado grandes para git normal
+Science/packed/
+Assets/StreamingAssets/*.fw
+# MuJoCo incorpora las rutas locales de las mallas. Science/prepare.py lo regenera.
+Assets/StreamingAssets/animal.mjb

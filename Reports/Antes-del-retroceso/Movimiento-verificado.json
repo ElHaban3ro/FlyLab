@@ -1,0 +1,232 @@
+{
+  "Walking": {
+    "intervals": 275,
+    "spikes": 60452,
+    "heading_degrees": 18,
+    "flags": 0,
+    "times_s": {
+      "oDN1": 0.015,
+      "tarsus": 2.505,
+      "LgAG2": 2.505,
+      "MN9": 2.85,
+      "extension": 2.85,
+      "mouth": 2.88,
+      "feed": 2.88,
+      "groom": null
+    },
+    "first_spikes_ms": {
+      "ORN": 0.2,
+      "P9": 0.8,
+      "oDN1": 11.3,
+      "DNa02": 12.6,
+      "PN": 60.7,
+      "LgAG2": 2490.6,
+      "DNg103": 2500.9,
+      "MN9": 2846.1,
+      "LB3c": 2865.1
+    },
+    "dust_input_s": null,
+    "dust_removed_s": null,
+    "mm": 19.4007,
+    "facets_checked": 396550,
+    "contact_height_mm": [
+      0.384,
+      0.399,
+      0.173,
+      0.423,
+      0.407,
+      0.19
+    ],
+    "support_mean": 4.9615,
+    "fast_speed_median_mm_per_s": 7.3427,
+    "worst_overlap_mm": 0.021,
+    "max_transform_error": 9.363168924636511e-07,
+    "front_contacts_during_brushing": 0,
+    "brushing_samples": 0
+  },
+  "Recovery": {
+    "intervals": 320,
+    "spikes": 126384,
+    "heading_degrees": 18,
+    "flags": 0,
+    "times_s": {
+      "oDN1": 0.015,
+      "tarsus": 3.555,
+      "LgAG2": 3.555,
+      "MN9": 3.75,
+      "extension": 3.75,
+      "mouth": 3.795,
+      "feed": 3.795,
+      "groom": 0.51
+    },
+    "first_spikes_ms": {
+      "ORN": 0.2,
+      "P9": 0.8,
+      "oDN1": 11.3,
+      "DNa02": 12.6,
+      "PN": 60.7,
+      "JO": 480.1,
+      "aDN1": 506.0,
+      "LgAG2": 3540.6,
+      "DNg103": 3550.9,
+      "MN9": 3747.7,
+      "LB3c": 3780.1
+    },
+    "dust_input_s": 0.48,
+    "dust_removed_s": 1.065,
+    "mm": 19.6592,
+    "facets_checked": 461440,
+    "contact_height_mm": [
+      0.392,
+      0.301,
+      0.155,
+      0.425,
+      0.404,
+      0.187
+    ],
+    "support_mean": 4.9304,
+    "fast_speed_median_mm_per_s": 6.6941,
+    "worst_overlap_mm": 0.021,
+    "max_transform_error": 9.363168924636511e-07,
+    "front_contacts_during_brushing": 0,
+    "brushing_samples": 48
+  },
+  "Dust": {
+    "intervals": 320,
+    "spikes": 121712,
+    "heading_degrees": 18,
+    "flags": 0,
+    "times_s": {
+      "oDN1": 0.015,
+      "tarsus": 3.555,
+      "LgAG2": 3.555,
+      "MN9": 3.99,
+      "extension": 3.99,
+      "mouth": 4.035,
+      "feed": 4.035,
+      "groom": 0.69
+    },
+    "first_spikes_ms": {
+      "ORN": 0.2,
+      "P9": 0.8,
+      "oDN1": 11.3,
+      "DNa02": 12.6,
+      "PN": 60.7,
+      "JO": 660.1,
+      "aDN1": 686.5,
+      "LgAG2": 3540.6,
+      "DNg103": 3550.9,
+      "MN9": 3982.5,
+      "LB3c": 4020.1
+    },
+    "dust_input_s": 0.66,
+    "dust_removed_s": 1.245,
+    "mm": 19.6461,
+    "facets_checked": 461440,
+    "contact_height_mm": [
+      0.382,
+      0.314,
+      0.132,
+      0.424,
+      0.406,
+      0.19
+    ],
+    "support_mean": 4.9416,
+    "fast_speed_median_mm_per_s": 6.8179,
+    "worst_overlap_mm": 0.0209,
+    "max_transform_error": 9.363168924636511e-07,
+    "front_contacts_during_brushing": 0,
+    "brushing_samples": 48
+  },
+  "Reverse": {
+    "intervals": 309,
+    "spikes": 30212,
+    "heading_degrees": -180,
+    "flags": 0,
+    "times_s": {
+      "oDN1": 0.015,
+      "tarsus": 3.765,
+      "LgAG2": 3.765,
+      "MN9": 4.485,
+      "extension": 4.485,
+      "mouth": 4.515,
+      "feed": 4.515,
+      "groom": null
+    },
+    "first_spikes_ms": {
+      "ORN": 0.2,
+      "P9": 0.8,
+      "oDN1": 11.3,
+      "DNa02": 12.6,
+      "PN": 162.3,
+      "LgAG2": 3750.6,
+      "DNg103": 3760.9,
+      "MN9": 4479.5,
+      "LB3c": 4500.1
+    },
+    "dust_input_s": null,
+    "dust_removed_s": null,
+    "mm": 26.8605,
+    "facets_checked": 445578,
+    "contact_height_mm": [
+      0.519,
+      0.356,
+      0.172,
+      0.394,
+      0.348,
+      0.182
+    ],
+    "support_mean": 5.0298,
+    "fast_speed_median_mm_per_s": 6.5216,
+    "worst_overlap_mm": 0.0214,
+    "max_transform_error": 9.201469932662576e-07,
+    "front_contacts_during_brushing": 0,
+    "brushing_samples": 0
+  },
+  "Reverse control": {
+    "intervals": 533,
+    "spikes": 10004,
+    "heading_degrees": -180,
+    "flags": 1,
+    "times_s": {
+      "oDN1": 0.015,
+      "tarsus": null,
+      "LgAG2": null,
+      "MN9": null,
+      "extension": null,
+      "mouth": null,
+      "feed": null,
+      "groom": null
+    },
+    "first_spikes_ms": {
+      "P9": 0.8,
+      "oDN1": 11.3,
+      "DNa02": 12.6
+    },
+    "dust_input_s": null,
+    "dust_removed_s": null,
+    "mm": 56.8687,
+    "facets_checked": 768586,
+    "contact_height_mm": [
+      0.567,
+      0.401,
+      0.227,
+      0.555,
+      0.413,
+      0.206
+    ],
+    "support_mean": 4.8479,
+    "fast_speed_median_mm_per_s": 6.7815,
+    "worst_overlap_mm": 0.0339,
+    "max_transform_error": 1.0145630486846358e-06,
+    "front_contacts_during_brushing": 0,
+    "brushing_samples": 0
+  },
+  "timed_matches": [
+    "spikes.csv",
+    "kinematics.csv",
+    "retina.csv",
+    "locomotion.csv",
+    "stimulus.csv"
+  ]
+}

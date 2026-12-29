@@ -1,0 +1,46 @@
+FlyWire 783, LIF, dt = 0.1 ms, seed = 42, ticks = 52650
+MN9 L 720575940618238523 = 0, MN9 R 720575940660219265 = 0 (atlas side)
+Spikes saved = 23307 of 23307. Discarded = 0.
+Group = walking, all LB3c
+GRN roots (32)
+720575940606002609
+720575940608305161
+720575940612010137
+720575940612445938
+720575940612579053
+720575940612612581
+720575940612670570
+720575940612950568
+720575940613601698
+720575940616742657
+720575940616885538
+720575940617000768
+720575940620296641
+720575940620589838
+720575940621502051
+720575940621754367
+720575940622486922
+720575940622731229
+720575940623629292
+720575940625861168
+720575940627907883
+720575940628853239
+720575940629388135
+720575940629852866
+720575940631147148
+720575940632627660
+720575940635172191
+720575940639198653
+720575940639259967
+720575940639332736
+720575940640649691
+720575940645332259
+NeuroMechFly / MuJoCo, dt 0.05 ms, controller interval 15 ms. Filters disabled bit mask 1024.
+Initial yaw = -135 deg. Origin before settling in mm = -10.8, -2.1.
+Ambient dust = False. Mean spacing 12 mm. Exposure ticks = .
+Rows saved = 351 of 351. First column is end of interval. Sensors at start, position at end.
+1 odor, 2 taste, 4 P9, 8 AL calibration, 16 MN9 readout, 32 grooming readout, 64 steering, 128 oDN1 readout, 256 vision, 1024 MDN readout.
+retina.csv in ommatidium ID order. A air, S substrate, P post or rim, F food. Obstacle readout only uses P.
+range_L/R are normalized silhouette and touch. stimulus.csv is labellar input only.
+Behavior 0..8 = En reposo, Explorando, Siguiendo el olor, Evitando un obstáculo, Probando el alimento, Alimentándose, Limpiando las antenas, Tras la ingesta, Retrocediendo. Mask bits 0..5 = LF LM LH RF RM RH. Axes +X forward, +Y left at zero yaw, +Z up.
+Inputs are programmed Hz per afferent. P9_L through MDN_R are counts per 15 ms. P9 is externally driven. TLA input follows foreleg contact.

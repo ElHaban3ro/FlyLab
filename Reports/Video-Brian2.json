@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "n_ticks": 50400,
+  "neurons": 138639,
+  "pairs": 15091983,
+  "driven_cells": 616,
+  "external_events": 88967,
+  "Brian2": 130043,
+  "Unity": 130043,
+  "all_ids_times_and_order_equal": true
+}

@@ -1,0 +1,534 @@
+{
+  "Rumbo-libre": {
+    "configurations": 32,
+    "observations": 96,
+    "by_condition": {
+      "0": {
+        "trials": 32,
+        "fed": 29,
+        "tarsal": 32,
+        "median_first_feed_among_successes_s": 3.45,
+        "trials_with_collisions": 14,
+        "contact_samples": 228,
+        "total_samples": 9180,
+        "contact_percent": 2.4837,
+        "also_successful_in_control": 29,
+        "control_only": 0,
+        "intervention_only": 0
+      },
+      "1": {
+        "trials": 32,
+        "fed": 7,
+        "tarsal": 12,
+        "median_first_feed_among_successes_s": 5.175,
+        "trials_with_collisions": 22,
+        "contact_samples": 474,
+        "total_samples": 15532,
+        "contact_percent": 3.0518,
+        "also_successful_in_control": 7,
+        "control_only": 22,
+        "intervention_only": 0
+      },
+      "256": {
+        "trials": 32,
+        "fed": 21,
+        "tarsal": 30,
+        "median_first_feed_among_successes_s": 3.675,
+        "trials_with_collisions": 25,
+        "contact_samples": 1683,
+        "total_samples": 11248,
+        "contact_percent": 14.9627,
+        "also_successful_in_control": 18,
+        "control_only": 11,
+        "intervention_only": 3
+      }
+    }
+  },
+  "Contraste": {
+    "configurations": 32,
+    "observations": 96,
+    "by_condition": {
+      "0": {
+        "trials": 32,
+        "fed": 26,
+        "tarsal": 30,
+        "median_first_feed_among_successes_s": 3.18,
+        "trials_with_collisions": 11,
+        "contact_samples": 208,
+        "total_samples": 8819,
+        "contact_percent": 2.3585,
+        "also_successful_in_control": 26,
+        "control_only": 0,
+        "intervention_only": 0
+      },
+      "1": {
+        "trials": 32,
+        "fed": 7,
+        "tarsal": 13,
+        "median_first_feed_among_successes_s": 3.21,
+        "trials_with_collisions": 15,
+        "contact_samples": 257,
+        "total_samples": 15231,
+        "contact_percent": 1.6873,
+        "also_successful_in_control": 7,
+        "control_only": 19,
+        "intervention_only": 0
+      },
+      "256": {
+        "trials": 32,
+        "fed": 26,
+        "tarsal": 32,
+        "median_first_feed_among_successes_s": 3.24,
+        "trials_with_collisions": 26,
+        "contact_samples": 1289,
+        "total_samples": 9310,
+        "contact_percent": 13.8453,
+        "also_successful_in_control": 21,
+        "control_only": 5,
+        "intervention_only": 5
+      }
+    }
+  },
+  "Orientacion": {
+    "configurations": 32,
+    "observations": 96,
+    "by_condition": {
+      "0": {
+        "trials": 32,
+        "fed": 29,
+        "tarsal": 32,
+        "median_first_feed_among_successes_s": 3.84,
+        "trials_with_collisions": 8,
+        "contact_samples": 108,
+        "total_samples": 9655,
+        "contact_percent": 1.1186,
+        "also_successful_in_control": 29,
+        "control_only": 0,
+        "intervention_only": 0
+      },
+      "1": {
+        "trials": 32,
+        "fed": 2,
+        "tarsal": 13,
+        "median_first_feed_among_successes_s": 5.2275,
+        "trials_with_collisions": 21,
+        "contact_samples": 345,
+        "total_samples": 16703,
+        "contact_percent": 2.0655,
+        "also_successful_in_control": 2,
+        "control_only": 27,
+        "intervention_only": 0
+      },
+      "1024": {
+        "trials": 32,
+        "fed": 26,
+        "tarsal": 28,
+        "median_first_feed_among_successes_s": 3.72,
+        "trials_with_collisions": 8,
+        "contact_samples": 2014,
+        "total_samples": 10322,
+        "contact_percent": 19.5117,
+        "also_successful_in_control": 25,
+        "control_only": 4,
+        "intervention_only": 1
+      }
+    },
+    "by_initial_yaw": {
+      "-180": {
+        "0": {
+          "trials": 4,
+          "fed": 4,
+          "tarsal": 4,
+          "median_first_feed_among_successes_s": 4.1775,
+          "trials_with_collisions": 0,
+          "contact_samples": 0,
+          "total_samples": 1139,
+          "contact_percent": 0.0,
+          "also_successful_in_control": 4,
+          "control_only": 0,
+          "intervention_only": 0
+        },
+        "1": {
+          "trials": 4,
+          "fed": 0,
+          "tarsal": 1,
+          "median_first_feed_among_successes_s": null,
+          "trials_with_collisions": 2,
+          "contact_samples": 36,
+          "total_samples": 2132,
+          "contact_percent": 1.6886,
+          "also_successful_in_control": 0,
+          "control_only": 4,
+          "intervention_only": 0
+        },
+        "1024": {
+          "trials": 4,
+          "fed": 4,
+          "tarsal": 4,
+          "median_first_feed_among_successes_s": 4.1775,
+          "trials_with_collisions": 0,
+          "contact_samples": 0,
+          "total_samples": 1139,
+          "contact_percent": 0.0,
+          "also_successful_in_control": 4,
+          "control_only": 0,
+          "intervention_only": 0
+        }
+      },
+      "-135": {
+        "0": {
+          "trials": 4,
+          "fed": 4,
+          "tarsal": 4,
+          "median_first_feed_among_successes_s": 4.47,
+          "trials_with_collisions": 4,
+          "contact_samples": 62,
+          "total_samples": 1250,
+          "contact_percent": 4.96,
+          "also_successful_in_control": 4,
+          "control_only": 0,
+          "intervention_only": 0
+        },
+        "1": {
+          "trials": 4,
+          "fed": 0,
+          "tarsal": 1,
+          "median_first_feed_among_successes_s": null,
+          "trials_with_collisions": 4,
+          "contact_samples": 76,
+          "total_samples": 2132,
+          "contact_percent": 3.5647,
+          "also_successful_in_control": 0,
+          "control_only": 4,
+          "intervention_only": 0
+        },
+        "1024": {
+          "trials": 4,
+          "fed": 0,
+          "tarsal": 0,
+          "median_first_feed_among_successes_s": null,
+          "trials_with_collisions": 4,
+          "contact_samples": 1936,
+          "total_samples": 2132,
+          "contact_percent": 90.8068,
+          "also_successful_in_control": 0,
+          "control_only": 4,
+          "intervention_only": 0
+        }
+      },
+      "-90": {
+        "0": {
+          "trials": 4,
+          "fed": 3,
+          "tarsal": 4,
+          "median_first_feed_among_successes_s": 4.455,
+          "trials_with_collisions": 4,
+          "contact_samples": 46,
+          "total_samples": 1448,
+          "contact_percent": 3.1768,
+          "also_successful_in_control": 3,
+          "control_only": 0,
+          "intervention_only": 0
+        },
+        "1": {
+          "trials": 4,
+          "fed": 0,
+          "tarsal": 2,
+          "median_first_feed_among_successes_s": null,
+          "trials_with_collisions": 4,
+          "contact_samples": 102,
+          "total_samples": 2132,
+          "contact_percent": 4.7842,
+          "also_successful_in_control": 0,
+          "control_only": 3,
+          "intervention_only": 0
+        },
+        "1024": {
+          "trials": 4,
+          "fed": 4,
+          "tarsal": 4,
+          "median_first_feed_among_successes_s": 4.5375,
+          "trials_with_collisions": 4,
+          "contact_samples": 78,
+          "total_samples": 1233,
+          "contact_percent": 6.326,
+          "also_successful_in_control": 3,
+          "control_only": 0,
+          "intervention_only": 1
+        }
+      },
+      "-45": {
+        "0": {
+          "trials": 4,
+          "fed": 4,
+          "tarsal": 4,
+          "median_first_feed_among_successes_s": 3.2625,
+          "trials_with_collisions": 0,
+          "contact_samples": 0,
+          "total_samples": 909,
+          "contact_percent": 0.0,
+          "also_successful_in_control": 4,
+          "control_only": 0,
+          "intervention_only": 0
+        },
+        "1": {
+          "trials": 4,
+          "fed": 1,
+          "tarsal": 3,
+          "median_first_feed_among_successes_s": 3.645,
+          "trials_with_collisions": 2,
+          "contact_samples": 43,
+          "total_samples": 1850,
+          "contact_percent": 2.3243,
+          "also_successful_in_control": 1,
+          "control_only": 3,
+          "intervention_only": 0
+        },
+        "1024": {
+          "trials": 4,
+          "fed": 4,
+          "tarsal": 4,
+          "median_first_feed_among_successes_s": 3.2625,
+          "trials_with_collisions": 0,
+          "contact_samples": 0,
+          "total_samples": 909,
+          "contact_percent": 0.0,
+          "also_successful_in_control": 4,
+          "control_only": 0,
+          "intervention_only": 0
+        }
+      },
+      "0": {
+        "0": {
+          "trials": 4,
+          "fed": 2,
+          "tarsal": 4,
+          "median_first_feed_among_successes_s": 2.9025,
+          "trials_with_collisions": 0,
+          "contact_samples": 0,
+          "total_samples": 1469,
+          "contact_percent": 0.0,
+          "also_successful_in_control": 2,
+          "control_only": 0,
+          "intervention_only": 0
+        },
+        "1": {
+          "trials": 4,
+          "fed": 0,
+          "tarsal": 1,
+          "median_first_feed_among_successes_s": null,
+          "trials_with_collisions": 2,
+          "contact_samples": 16,
+          "total_samples": 2132,
+          "contact_percent": 0.7505,
+          "also_successful_in_control": 0,
+          "control_only": 2,
+          "intervention_only": 0
+        },
+        "1024": {
+          "trials": 4,
+          "fed": 2,
+          "tarsal": 4,
+          "median_first_feed_among_successes_s": 2.9025,
+          "trials_with_collisions": 0,
+          "contact_samples": 0,
+          "total_samples": 1469,
+          "contact_percent": 0.0,
+          "also_successful_in_control": 2,
+          "control_only": 0,
+          "intervention_only": 0
+        }
+      },
+      "45": {
+        "0": {
+          "trials": 4,
+          "fed": 4,
+          "tarsal": 4,
+          "median_first_feed_among_successes_s": 3.0375,
+          "trials_with_collisions": 0,
+          "contact_samples": 0,
+          "total_samples": 1062,
+          "contact_percent": 0.0,
+          "also_successful_in_control": 4,
+          "control_only": 0,
+          "intervention_only": 0
+        },
+        "1": {
+          "trials": 4,
+          "fed": 1,
+          "tarsal": 1,
+          "median_first_feed_among_successes_s": 6.81,
+          "trials_with_collisions": 3,
+          "contact_samples": 17,
+          "total_samples": 2061,
+          "contact_percent": 0.8248,
+          "also_successful_in_control": 1,
+          "control_only": 3,
+          "intervention_only": 0
+        },
+        "1024": {
+          "trials": 4,
+          "fed": 4,
+          "tarsal": 4,
+          "median_first_feed_among_successes_s": 3.0375,
+          "trials_with_collisions": 0,
+          "contact_samples": 0,
+          "total_samples": 1062,
+          "contact_percent": 0.0,
+          "also_successful_in_control": 4,
+          "control_only": 0,
+          "intervention_only": 0
+        }
+      },
+      "90": {
+        "0": {
+          "trials": 4,
+          "fed": 4,
+          "tarsal": 4,
+          "median_first_feed_among_successes_s": 3.4725,
+          "trials_with_collisions": 0,
+          "contact_samples": 0,
+          "total_samples": 1204,
+          "contact_percent": 0.0,
+          "also_successful_in_control": 4,
+          "control_only": 0,
+          "intervention_only": 0
+        },
+        "1": {
+          "trials": 4,
+          "fed": 0,
+          "tarsal": 2,
+          "median_first_feed_among_successes_s": null,
+          "trials_with_collisions": 2,
+          "contact_samples": 35,
+          "total_samples": 2132,
+          "contact_percent": 1.6417,
+          "also_successful_in_control": 0,
+          "control_only": 4,
+          "intervention_only": 0
+        },
+        "1024": {
+          "trials": 4,
+          "fed": 4,
+          "tarsal": 4,
+          "median_first_feed_among_successes_s": 3.4725,
+          "trials_with_collisions": 0,
+          "contact_samples": 0,
+          "total_samples": 1204,
+          "contact_percent": 0.0,
+          "also_successful_in_control": 4,
+          "control_only": 0,
+          "intervention_only": 0
+        }
+      },
+      "135": {
+        "0": {
+          "trials": 4,
+          "fed": 4,
+          "tarsal": 4,
+          "median_first_feed_among_successes_s": 4.05,
+          "trials_with_collisions": 0,
+          "contact_samples": 0,
+          "total_samples": 1174,
+          "contact_percent": 0.0,
+          "also_successful_in_control": 4,
+          "control_only": 0,
+          "intervention_only": 0
+        },
+        "1": {
+          "trials": 4,
+          "fed": 0,
+          "tarsal": 2,
+          "median_first_feed_among_successes_s": null,
+          "trials_with_collisions": 2,
+          "contact_samples": 20,
+          "total_samples": 2132,
+          "contact_percent": 0.9381,
+          "also_successful_in_control": 0,
+          "control_only": 4,
+          "intervention_only": 0
+        },
+        "1024": {
+          "trials": 4,
+          "fed": 4,
+          "tarsal": 4,
+          "median_first_feed_among_successes_s": 4.05,
+          "trials_with_collisions": 0,
+          "contact_samples": 0,
+          "total_samples": 1174,
+          "contact_percent": 0.0,
+          "also_successful_in_control": 4,
+          "control_only": 0,
+          "intervention_only": 0
+        }
+      }
+    }
+  },
+  "Posiciones": {
+    "configurations": 48,
+    "observations": 96,
+    "by_condition": {
+      "0": {
+        "trials": 48,
+        "fed": 44,
+        "tarsal": 47,
+        "median_first_feed_among_successes_s": 3.255,
+        "trials_with_collisions": 16,
+        "contact_samples": 274,
+        "total_samples": 12787,
+        "contact_percent": 2.1428,
+        "also_successful_in_control": 44,
+        "control_only": 0,
+        "intervention_only": 0
+      },
+      "1": {
+        "trials": 48,
+        "fed": 13,
+        "tarsal": 20,
+        "median_first_feed_among_successes_s": 4.11,
+        "trials_with_collisions": 28,
+        "contact_samples": 600,
+        "total_samples": 22527,
+        "contact_percent": 2.6635,
+        "also_successful_in_control": 12,
+        "control_only": 32,
+        "intervention_only": 1
+      }
+    }
+  },
+  "Forrajeo": {
+    "configurations": 24,
+    "observations": 48,
+    "by_condition": {
+      "0": {
+        "trials": 24,
+        "fed": 22,
+        "tarsal": 24,
+        "median_first_feed_among_successes_s": 3.1125,
+        "trials_with_collisions": 1,
+        "contact_samples": 30,
+        "total_samples": 5801,
+        "contact_percent": 0.5172,
+        "also_successful_in_control": 22,
+        "control_only": 0,
+        "intervention_only": 0
+      },
+      "1": {
+        "trials": 24,
+        "fed": 10,
+        "tarsal": 14,
+        "median_first_feed_among_successes_s": 6.0825,
+        "trials_with_collisions": 12,
+        "contact_samples": 176,
+        "total_samples": 11179,
+        "contact_percent": 1.5744,
+        "also_successful_in_control": 10,
+        "control_only": 12,
+        "intervention_only": 0
+      }
+    },
+    "extra_controls": 8,
+    "long_trials": 4,
+    "long_minimum_upright": 0.9419
+  }
+}

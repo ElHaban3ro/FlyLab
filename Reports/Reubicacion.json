@@ -1,0 +1,55 @@
+{
+  "intervention_s": 0.99,
+  "identical_prefix_events": 3616,
+  "shared_location_mm": [
+    -4.3076,
+    0.504
+  ],
+  "branches": {
+    "Arriba": {
+      "duration_s": 3.42,
+      "tarsus_s": 3.15,
+      "feeding_s": 3.3,
+      "new_odor_hz": [
+        20.863,
+        11.55
+      ],
+      "movement_mm": [
+        13.276,
+        4.286
+      ],
+      "spikes": 21686,
+      "turn_deg": 40.986
+    },
+    "Abajo": {
+      "duration_s": 7.995,
+      "tarsus_s": 7.815,
+      "feeding_s": null,
+      "new_odor_hz": [
+        15.44,
+        16.724
+      ],
+      "movement_mm": [
+        15.135,
+        -4.131
+      ],
+      "spikes": 39839,
+      "turn_deg": 27.623
+    },
+    "Retirada": {
+      "duration_s": 7.995,
+      "tarsus_s": null,
+      "feeding_s": null,
+      "new_odor_hz": [
+        0.0,
+        0.0
+      ],
+      "movement_mm": [
+        11.715,
+        0.293
+      ],
+      "spikes": 13296,
+      "turn_deg": 48.304
+    }
+  }
+}

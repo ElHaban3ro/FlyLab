@@ -1,0 +1,128 @@
+{
+  "neurons": 138639,
+  "directed_pairs": 15091983,
+  "contacts": 54492922,
+  "max_input": 10356,
+  "max_output": 9783,
+  "annotated_somata": 118086,
+  "alternate_anchors": 20539,
+  "without_annotation": 14,
+  "trees": 138639,
+  "nodes": 268127063,
+  "mapped_sites": 54492922,
+  "identical_counts": 15091983,
+  "different_counts": 0,
+  "source_endpoints": 108985844,
+  "mn9_inputs": [
+    {
+      "pre": "720575940615023535",
+      "post": "720575940618238523",
+      "sites": 631,
+      "signed_weight": 631,
+      "primary_region": "GNG",
+      "median_distance_swc_um": [
+        0.4895,
+        0.2085
+      ]
+    },
+    {
+      "pre": "720575940607272649",
+      "post": "720575940618238523",
+      "sites": 472,
+      "signed_weight": 472,
+      "primary_region": "GNG",
+      "median_distance_swc_um": [
+        0.5119,
+        0.1937
+      ]
+    },
+    {
+      "pre": "720575940624966840",
+      "post": "720575940618238523",
+      "sites": 387,
+      "signed_weight": -387,
+      "primary_region": "GNG",
+      "median_distance_swc_um": [
+        0.4977,
+        0.2191
+      ]
+    },
+    {
+      "pre": "720575940621261296",
+      "post": "720575940618238523",
+      "sites": 321,
+      "signed_weight": 321,
+      "primary_region": "GNG",
+      "median_distance_swc_um": [
+        0.567,
+        0.1893
+      ]
+    },
+    {
+      "pre": "720575940611167842",
+      "post": "720575940618238523",
+      "sites": 273,
+      "signed_weight": -273,
+      "primary_region": "GNG",
+      "median_distance_swc_um": [
+        0.5184,
+        0.1915
+      ]
+    },
+    {
+      "pre": "720575940627099338",
+      "post": "720575940660219265",
+      "sites": 561,
+      "signed_weight": 561,
+      "primary_region": "GNG",
+      "median_distance_swc_um": [
+        0.482,
+        0.208
+      ]
+    },
+    {
+      "pre": "720575940636809646",
+      "post": "720575940660219265",
+      "sites": 448,
+      "signed_weight": -448,
+      "primary_region": "GNG",
+      "median_distance_swc_um": [
+        0.4962,
+        0.1969
+      ]
+    },
+    {
+      "pre": "720575940623211725",
+      "post": "720575940660219265",
+      "sites": 424,
+      "signed_weight": 424,
+      "primary_region": "GNG",
+      "median_distance_swc_um": [
+        0.4958,
+        0.2047
+      ]
+    },
+    {
+      "pre": "720575940632252743",
+      "post": "720575940660219265",
+      "sites": 281,
+      "signed_weight": 281,
+      "primary_region": "GNG",
+      "median_distance_swc_um": [
+        0.5242,
+        0.2017
+      ]
+    },
+    {
+      "pre": "720575940620156209",
+      "post": "720575940660219265",
+      "sites": 267,
+      "signed_weight": -267,
+      "primary_region": "GNG",
+      "median_distance_swc_um": [
+        0.4811,
+        0.1922
+      ]
+    }
+  ]
+}

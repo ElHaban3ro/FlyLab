@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "matching_unity_intervals": 275,
+  "total_s": 12.0,
+  "feed_s": 2.88,
+  "meal_threshold_s": 4.68,
+  "suppression_ends_s": 9.675,
+  "odor_resumes_s": 9.69,
+  "displacement_during_suppression_mm": 14.3698,
+  "travel_during_suppression_mm": 36.1191,
+  "next_meal_s": 11.775
+}

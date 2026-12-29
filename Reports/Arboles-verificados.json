@@ -1,0 +1,18 @@
+{
+  "flywire_version": 783,
+  "source_rows": 268281651,
+  "trees_checked": 138639,
+  "trees_outside_model": 634,
+  "nodes_checked": 268127063,
+  "exact_parent_links": 267988424,
+  "max_abs_error_per_axis_nm": [
+    8.0,
+    8.0,
+    8.0
+  ],
+  "mean_abs_error_per_axis_nm": [
+    3.990152,
+    3.989556,
+    4.000015
+  ]
+}

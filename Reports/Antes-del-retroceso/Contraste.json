@@ -1,0 +1,41 @@
+{
+  "0": {
+    "trials": 32,
+    "fed": 26,
+    "tarsal": 30,
+    "median_first_feed_among_successes_s": 3.2475,
+    "trials_with_collisions": 11,
+    "contact_samples": 236,
+    "total_samples": 9054,
+    "contact_percent": 2.6066,
+    "also_successful_in_control": 26,
+    "control_only": 0,
+    "intervention_only": 0
+  },
+  "1": {
+    "trials": 32,
+    "fed": 7,
+    "tarsal": 11,
+    "median_first_feed_among_successes_s": 2.61,
+    "trials_with_collisions": 14,
+    "contact_samples": 733,
+    "total_samples": 14865,
+    "contact_percent": 4.931,
+    "also_successful_in_control": 7,
+    "control_only": 19,
+    "intervention_only": 0
+  },
+  "256": {
+    "trials": 32,
+    "fed": 21,
+    "tarsal": 27,
+    "median_first_feed_among_successes_s": 3.87,
+    "trials_with_collisions": 26,
+    "contact_samples": 3160,
+    "total_samples": 11869,
+    "contact_percent": 26.624,
+    "also_successful_in_control": 19,
+    "control_only": 7,
+    "intervention_only": 2
+  }
+}
